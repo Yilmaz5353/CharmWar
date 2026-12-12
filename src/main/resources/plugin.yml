@@ -1,0 +1,25 @@
+name: CharmWar
+version: 1.0.0
+main: dev.furkan.charmwar.CharmWarPlugin
+api-version: '26.2'
+author: OpenAI
+description: Kula savasi icin buyulu carmlar, secim menusu ve oldurme tablosu.
+
+commands:
+  charmshop:
+    description: Tum uygun oyunculara carm secim menusunu acar.
+    usage: /charmshop
+    permission: charmwar.admin
+  charmclear:
+    description: Oyuncularin carmlarini siler ve secim haklarini yeniler.
+    usage: /charmclear
+    permission: charmwar.admin
+  start:
+    description: Kula savasini geri sayimla baslatir ve oldurme tablosunu acar.
+    usage: /start
+    permission: charmwar.admin
+
+permissions:
+  charmwar.admin:
+    description: CharmWar yonetim komutlarini kullanabilir.
+    default: op

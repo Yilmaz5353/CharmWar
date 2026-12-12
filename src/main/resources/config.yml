@@ -1,0 +1,38 @@
+# CharmWar - Spigot 26.2 ayarlari
+# Sureler saniye, hasar Minecraft can puani (10 puan = 5 kalp) cinsindendir.
+
+flight:
+  vertical-velocity: 1.27
+  maximum-uses: 3
+
+rabbit:
+  duration-seconds: 20
+  cooldown-seconds: 180
+  jump-amplifier: 1 # 1 = Ziplama II
+
+fire-shield:
+  cooldown-seconds: 300
+  area-half-size: 2.5 # X/Z eksenlerinde toplam 5x5 alan
+  vertical-half-size: 3.0
+  damage: 10.0
+  fire-ticks: 80
+  knockback: 1.6
+  animation-ticks: 12
+
+slam:
+  cooldown-seconds: 180
+  area-half-size: 2.5
+  vertical-half-size: 3.0
+  launch-velocity: 2.9
+  animation-ticks: 12
+
+ice-seal:
+  cooldown-seconds: 180
+  duration-seconds: 5
+
+teleport:
+  return-window-seconds: 30
+
+start:
+  countdown-seconds: 3
+  scoreboard-title: '&6&lKULA SAVASI'
